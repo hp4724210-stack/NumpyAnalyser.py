@@ -1,22 +1,25 @@
 # ⚡ NumPy Analyzer — Interactive Array Toolkit
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Welcome+to+NumPy+Analyzer;Explore+the+Power+of+NumPy;Create.+Analyze.+Transform](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=28\&duration=3000\&pause=1000\&color=00BFFF\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+NumPy+Analyzer;Explore+the+Power+of+NumPy;Create.+Analyze.+Transform)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Welcome+to+NumPy+Analyzer;Explore+the+Power+of+NumPy;Create.+Analyze.+Transform" alt="NumPy Analyzer Typing Animation" />
 
-\<br>
+<br>
 
 **A Python-powered interactive toolkit for creating, manipulating, and analyzing NumPy arrays.**
 
-\<br>
+<br>
 
-\<img src="[https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge\&logo=python\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/NumPy-Array%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Array%20Computing-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Project-Interactive-00BFFF?style=for-the-badge](https://img.shields.io/badge/Project-Interactive-00BFFF?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" />
+<img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python Badge" />
+<img src="https://img.shields.io/badge/NumPy-Array%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy Badge" />
+<img src="https://img.shields.io/badge/Project-Interactive-00BFFF?style=for-the-badge" alt="Interactive Project" />
+<img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Project Status" />
 
-\<br>\<br>
+<br><br>
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:001F3F,50:0077B6,100:00BFFF&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:001F3F,50:0077B6,100:00BFFF\&height=3\&section=header)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:001F3F,50:0077B6,100:00BFFF&height=3&section=header" width="100%" alt="Blue Divider" />
 
-\</div>
+</div>
 
 ## 🚀 About The Project
 
@@ -24,16 +27,18 @@
 
 It allows users to create different dimensional arrays, perform mathematical calculations, combine or split arrays, search and filter values, and calculate statistical results through a simple interactive console interface.
 
+This project is designed to improve practical knowledge of Python and NumPy.
+
 ## ✨ Key Features
 
-| No. | Feature                   | Description                                        |
-| :-: | :------------------------ | :------------------------------------------------- |
-|  01 | 🔢 Array Creation         | Create 1D, 2D and 3D arrays                        |
-|  02 | ➕ Mathematical Operations | Addition, subtraction, multiplication and division |
-|  03 | 🔗 Combine & Split        | Stack and split NumPy arrays                       |
-|  04 | 🔍 Search & Sort          | Search values, sort arrays and filter elements     |
-|  05 | 📊 Statistics             | Sum, mean, median, standard deviation and variance |
-|  06 | 🚪 Exit                   | Exit the application safely                        |
+| No. | Feature | Description |
+| :-: | :--- | :--- |
+| 01 | 🔢 Array Creation | Create 1D, 2D and 3D arrays |
+| 02 | ➕ Mathematical Operations | Addition, subtraction, multiplication and division |
+| 03 | 🔗 Combine & Split | Stack and split NumPy arrays |
+| 04 | 🔍 Search & Sort | Search values, sort arrays and filter elements |
+| 05 | 📊 Statistics | Sum, mean, median, standard deviation and variance |
+| 06 | 🚪 Exit | Exit the application safely |
 
 ## 🛠️ Technologies Used
 
@@ -131,7 +136,7 @@ NumPy-Analyzer/
 
 ## 👨‍💻 Author
 
-\<div align="center">
+<div align="center">
 
 ### **HARSHIL**
 
@@ -139,18 +144,18 @@ NumPy-Analyzer/
 
 **Python • NumPy • AI • Technology**
 
-\<br>
+<br>
 
-\<a href="[https://github.com/YOUR-USERNAME](https://github.com/YOUR-USERNAME)">
-\<img src="[https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge\&logo=github)" />
-\</a>
+<a href="https://github.com/YOUR-USERNAME">
+<img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+</a>
 
-\<br>\<br>
+<br><br>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0077B6,100:00BFFF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:001F3F,50:0077B6,100:00BFFF\&height=120\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0077B6,100:00BFFF&height=120&section=footer" width="100%" alt="Blue Thunder Footer" />
 
 ### ⭐ If you like this project, consider giving it a Star!
 
 **Thanks for Visiting! 🚀**
 
-\</div>
+</div>
