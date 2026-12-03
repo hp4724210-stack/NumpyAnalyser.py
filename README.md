@@ -148,23 +148,6 @@ NumPy-Analyzer/
 - [ ] Create a graphical user interface.
 - [ ] Add visualization using Matplotlib.
 
-## 📊 GitHub Statistics
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="95%" alt="GitHub Statistics" />
-
-<br><br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="70%" alt="Top Programming Languages" />
-
-<br><br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-USERNAME&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Contribution Streak" />
-
-</div>
 
 ## 👨‍💻 Author
 
