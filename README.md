@@ -1,4 +1,4 @@
-# ⚡ NumPy Analyzer — Interactive Array Toolkit
+⚡ NumPy Analyzer — Interactive Array Toolkit
 
 \<div align="center">
 
@@ -140,7 +140,7 @@ NumPy-Analyzer/
 
 \<div align="center">
 
-### **HARSHIL | HRSXILVERSE**
+### **HARSHIL
 
 *Building. Learning. Innovating.*
 
