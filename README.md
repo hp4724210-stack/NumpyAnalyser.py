@@ -149,6 +149,10 @@ NumPy-Analyzer/
 - [ ] Add visualization using Matplotlib.
 
 
+<a href="https://drive.google.com/file/d/1fzElIcDYiOK_6oQEibSCmsuZB1rnsURM/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/▶-Watch%20Demo%20Video-181717?style=for-the-badge&logo=github&logoColor=white" alt="Watch Demo Video" />
+</a>
+
 ## 👨‍💻 Author
 
 <div align="center">
