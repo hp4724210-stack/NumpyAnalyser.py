@@ -1,8 +1,8 @@
-⚡ NumPy Analyzer — Interactive Array Toolkit
+# ⚡ NumPy Analyzer — Interactive Array Toolkit
 
 \<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Welcome+to+NumPy+Analyzer;Explore+the+Power+of+NumPy;Create.+Analyze.+Transform](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=28\&duration=3000\&pause=1000\&color=00BFFF\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+NumPy+Analyzer;Explore+the+Power+of+NumPy;Create.+Analyze.+Transform)." alt="Typing SVG" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Welcome+to+NumPy+Analyzer;Explore+the+Power+of+NumPy;Create.+Analyze.+Transform](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=28\&duration=3000\&pause=1000\&color=00BFFF\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+NumPy+Analyzer;Explore+the+Power+of+NumPy;Create.+Analyze.+Transform)" alt="Typing SVG" />
 
 \<br>
 
@@ -10,10 +10,7 @@
 
 \<br>
 
-\<img src="[https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge\&logo=python\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/NumPy-Array%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Array%20Computing-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Project-Interactive-00BFFF?style=for-the-badge](https://img.shields.io/badge/Project-Interactive-00BFFF?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge\&logo=python\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/NumPy-Array%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Array%20Computing-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Project-Interactive-00BFFF?style=for-the-badge](https://img.shields.io/badge/Project-Interactive-00BFFF?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" />
 
 \<br>\<br>
 
@@ -27,18 +24,16 @@
 
 It allows users to create different dimensional arrays, perform mathematical calculations, combine or split arrays, search and filter values, and calculate statistical results through a simple interactive console interface.
 
-This project is designed to improve practical knowledge of Python and NumPy.
-
 ## ✨ Key Features
 
-| No. | Feature                   | Description                                                  |
-| :-: | ------------------------- | ------------------------------------------------------------ |
-|  01 | 🔢 Array Creation         | Create 1D, 2D and 3D arrays                                  |
-|  02 | ➕ Mathematical Operations | Addition, subtraction, multiplication and division           |
-|  03 | 🔗 Combine & Split        | Stack and split NumPy arrays                                 |
-|  04 | 🔍 Search & Sort          | Search values, sort arrays and filter elements               |
-|  05 | 📊 Statistics             | Calculate sum, mean, median, standard deviation and variance |
-|  06 | 🚪 Exit                   | Exit the application safely                                  |
+| No. | Feature                   | Description                                        |
+| :-: | :------------------------ | :------------------------------------------------- |
+|  01 | 🔢 Array Creation         | Create 1D, 2D and 3D arrays                        |
+|  02 | ➕ Mathematical Operations | Addition, subtraction, multiplication and division |
+|  03 | 🔗 Combine & Split        | Stack and split NumPy arrays                       |
+|  04 | 🔍 Search & Sort          | Search values, sort arrays and filter elements     |
+|  05 | 📊 Statistics             | Sum, mean, median, standard deviation and variance |
+|  06 | 🚪 Exit                   | Exit the application safely                        |
 
 ## 🛠️ Technologies Used
 
@@ -70,7 +65,7 @@ pip install numpy
 ### 4. Run the Program
 
 ```bash
-python main.py
+python NumpyAnalyser.py
 ```
 
 ## 💻 Application Preview
@@ -111,10 +106,8 @@ Enter your choice:
 ```text
 NumPy-Analyzer/
 │
-├── main.py
-│
+├── NumpyAnalyser.py
 ├── README.md
-│
 └── requirements.txt
 ```
 
@@ -140,7 +133,7 @@ NumPy-Analyzer/
 
 \<div align="center">
 
-### **HARSHIL
+### **HARSHIL**
 
 *Building. Learning. Innovating.*
 
@@ -148,7 +141,9 @@ NumPy-Analyzer/
 
 \<br>
 
-\<a href="[https://github.com/YOUR-USERNAME](https://github.com/YOUR-USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge\&logo=github)" /> \</a>
+\<a href="[https://github.com/YOUR-USERNAME](https://github.com/YOUR-USERNAME)">
+\<img src="[https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge\&logo=github)" />
+\</a>
 
 \<br>\<br>
 
@@ -159,4 +154,3 @@ NumPy-Analyzer/
 **Thanks for Visiting! 🚀**
 
 \</div>
-# NumpyAnalyser.py
